@@ -97,6 +97,8 @@ Clear command: ![Clear prompt](screenshots/clear.png)
 Echo command: ![Echo prompt](screenshots/echo.png)
 Help command: ![Help prompt](screenshots/help.png)
 Shutdown command: ![Shutdown prompt](screenshots/shutdown.png)
+Framebuffer Output: ![Framebuffer](screenshots/framebuffer_output.png)
+EAX Log: ![EAX Log](screenshots/eax_log.png)
 
 What I Learned
 
